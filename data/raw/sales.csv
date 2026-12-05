@@ -1,0 +1,16 @@
+order_id,customer,product,category,price,quantity,order_date,city
+1001,Ahmed,Laptop,Electronics,8000,1,2026-11-20,Tangier
+1002,Sara,Phone,Electronics,3000,2,2026-11-20,Tetouan
+1003,Youssef,Mouse,Accessories,150,4,2026-11-21,Larache
+1002,Sara,Phone,Electronics,3000,2,2026-11-20,Tetouan
+1004,,Tablet,Electronics,5000,1,2026-11-21,Tangier
+1005,Fatima,Keyboard,Accessories,250,2,2026-11-22,Tetouan
+1006,Omar,Monitor,Electronics,1800,-1,2026-11-22,Larache
+1007,Lina,Headphones,Accessories,600,,2026-11-23,Rabat
+1008,Hamza,Laptop,Electronics,,1,2026-11-23,Tangier
+1009,Salma,Phone,Electronics,3000,1,2026-11-24,Rabat
+1010,Karim,,Electronics,4500,1,2026-11-24,Tetouan
+1011,Nadia,Mouse,Accessories,150,3,2026-11-25,Larache
+1012,Adam,Monitor,Electronics,1800,2,2026-11-25,Tangier
+1013,Meryem,Keyboard,Accessories,250,1,2026-11-26,Rabat
+1014,Yassine,Tablet,Electronics,5000,2,2026-11-26,Tetouan

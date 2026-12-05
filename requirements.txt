@@ -1,0 +1,4 @@
+deltalake
+pandas
+pyarrow
+jupyter
