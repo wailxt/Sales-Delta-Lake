@@ -2,3 +2,4 @@ deltalake
 pandas
 pyarrow
 jupyter
+streamlit
