@@ -18,7 +18,7 @@ print(sales_df)
 
 # 3. Write data into a Delta Lake table
 write_deltalake(
-    str(BRONZE_PATH),
+    BRONZE_PATH,
     sales_df,
     mode="overwrite"
 )
@@ -28,7 +28,7 @@ print("\nData successfully written to Bronze!")
 
 
 # 4. Read the Delta Lake table
-bronze_table = DeltaTable(str(BRONZE_PATH))
+bronze_table = DeltaTable(BRONZE_PATH)
 
 print("\nDelta table version:", bronze_table.version())
 

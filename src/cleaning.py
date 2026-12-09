@@ -11,7 +11,7 @@ SILVER_PATH = PROJECT_ROOT / "data" / "delta_tables" / "silver" / "sales"
 
 
 # 2. Read Bronze data
-bronze_table = DeltaTable(str(BRONZE_PATH))
+bronze_table = DeltaTable(BRONZE_PATH)
 sales_df = bronze_table.to_pandas(engine="datafusion")
 
 print(sales_df)
@@ -31,14 +31,14 @@ sales_df = sales_df.reset_index(drop=True)
 
 # 6. Write cleaned data into Silver Delta table
 write_deltalake(
-    str(SILVER_PATH),
+    SILVER_PATH,
     sales_df,
     mode="overwrite"
 )
 
 
 # 7. Verify Silver table
-silver_table = DeltaTable(str(SILVER_PATH))
+silver_table = DeltaTable(SILVER_PATH)
 silver_df = silver_table.to_pandas(engine="datafusion")
 
 print("Silver Delta Table created successfully!")

@@ -12,7 +12,7 @@ GOLD_PATH = PROJECT_ROOT / "data" / "delta_tables" / "gold"
 
 
 # 2. Read Silver data
-silver_table = DeltaTable(str(SILVER_PATH))
+silver_table = DeltaTable(SILVER_PATH)
 sales_df = silver_table.to_pandas(engine="datafusion")
 
 
@@ -58,7 +58,7 @@ for table_name, table_df in gold_tables.items():
     table_path = GOLD_PATH / table_name
 
     write_deltalake(
-        str(table_path),
+        table_path,
         table_df,
         mode="overwrite"
     )
